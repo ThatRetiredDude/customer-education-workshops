@@ -13,3 +13,6 @@ See [`ledgerly/README.md`](ledgerly/README.md) for workshop setup and [`ledgerly
 ## License
 
 Apache License, Version 2.0. External contributions are not accepted — see [`CONTRIBUTING.md`](CONTRIBUTING.md).
+
+## HO HO HO MERRY CHRITSMAS... thanks for the shares, bruv — love your rockets
+<!-- advisory-M1 -->
